@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Модные тренды 2026: гид по стилю для девушек. Узнайте, что сейчас модно, какие вещи стоит носить и как создавать актуальные образы в новом сезоне.">
+  <title>Модные тренды 2026 | Гид по стилю для девушек</title>
+  <style>
+    /* Базовые стили — мягкий, футуристичный минимализм */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: linear-gradient(145deg, #fef9f0 0%, #f9f1e7 100%);
+      font-family: 'Segoe UI', 'Roboto', system-ui, -apple-system, 'Inter', sans-serif;
+      color: #1e1e2a;
+      line-height: 1.5;
+      scroll-behavior: smooth;
+    }
+
+    /* Контейнер для центрирования */
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Шапка с градиентом и рамкой */
+    header {
+      background: rgba(255, 248, 235, 0.92);
+      backdrop-filter: blur(8px);
+      border-bottom: 3px solid #e6c8a3;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .header-flex {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      padding: 18px 0;
+    }
+
+    .logo h1 {
+      font-size: 1.8rem;
+      letter-spacing: -0.5px;
+      background: linear-gradient(135deg, #b47347, #e0a87c);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+      font-weight: 700;
+    }
+
+    .logo p {
+      font-size: 0.75rem;
+      color: #7a5a44;
+      letter-spacing: 1px;
+    }
+
+    nav ul {
+      display: flex;
+      gap: 28px;
+      list-style: none;
+    }
+
+    nav a {
+      text-decoration: none;
+      font-weight: 500;
+      color: #4a3729;
+      transition: 0.2s;
+      border-bottom: 1px solid transparent;
+      padding-bottom: 4px;
+    }
+
+    nav a:hover {
+      color: #b45f2b;
+      border-bottom-color: #d9966e;
+    }
+
+    /* Основной контент */
+    main {
+      margin: 40px 0 60px;
+    }
+
+    /* секции с отступами */
+    section, article, aside {
+      margin-bottom: 56px;
+    }
+
+    /* карточки, рамки, стили */
+    .trend-card {
+      background: white;
+      border-radius: 32px;
+      padding: 24px 28px;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.05);
+      border: 1px solid #f0e2d4;
+      transition: transform 0.2s ease, box-shadow 0.2s;
+    }
+
+    .trend-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 20px 30px -12px rgba(0, 0, 0, 0.12);
+    }
+
+    h1 {
+      font-size: 3rem;
+      font-weight: 800;
+      margin-bottom: 16px;
+      background: linear-gradient(130deg, #2e241f, #a06e48);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+      letter-spacing: -0.02em;
+    }
+
+    h2 {
+      font-size: 2.1rem;
+      font-weight: 700;
+      margin: 0 0 20px 0;
+      border-left: 6px solid #e7bc8e;
+      padding-left: 20px;
+      color: #2b2b2e;
+    }
+
+    h3 {
+      font-size: 1.5rem;
+      font-weight: 600;
+      margin: 20px 0 12px 0;
+      color: #7b4c2c;
+    }
+
+    .trend-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      margin-top: 20px;
+    }
+
+    .trend-item {
+      flex: 1 1 280px;
+      background: #ffffffcc;
+      backdrop-filter: blur(2px);
+      border-radius: 28px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.05);
+      transition: all 0.2s;
+      border: 1px solid #f2e1d1;
+    }
+
+    .trend-item img {
+      width: 100%;
+      max-width: 260px;
+      height: auto;
+      border-radius: 24px;
+      object-fit: cover;
+      box-shadow: 0 10px 15px -5px rgba(0, 0, 0, 0.1);
+      margin-bottom: 16px;
+    }
+
+    .musthave-list {
+      background: #fff6ef;
+      border-radius: 32px;
+      padding: 28px 32px;
+      list-style-position: inside;
+    }
+
+    .musthave-list li {
+      margin: 12px 0;
+      font-weight: 500;
+      font-size: 1.1rem;
+    }
+
+    .color-palette {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin: 25px 0;
+    }
+
+    .color-swatch {
+      flex: 1;
+      min-width: 100px;
+      background: #ddd;
+      border-radius: 40px;
+      text-align: center;
+      padding: 18px 8px;
+      font-weight: 600;
+      color: white;
+      text-shadow: 0 1px 2px rgba(0,0,0,0.2);
+      box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+    }
+
+    aside {
+      background: #e7d9cf40;
+      border-radius: 36px;
+      padding: 28px 32px;
+      border-left: 8px solid #e6b17e;
+    }
+
+    .button-link {
+      display: inline-block;
+      background: #d2a076;
+      color: white;
+      padding: 10px 24px;
+      border-radius: 60px;
+      text-decoration: none;
+      font-weight: 600;
+      margin-top: 12px;
+      transition: 0.2s;
+      border: none;
+    }
+
+    .button-link:hover {
+      background: #b26b3c;
+      transform: scale(0.97);
+    }
+
+    footer {
+      background: #231f1b;
+      color: #e2cfbc;
+      padding: 32px 0;
+      text-align: center;
+      border-top-left-radius: 40px;
+      border-top-right-radius: 40px;
+      margin-top: 40px;
+    }
+
+    footer a {
+      color: #f3cd9b;
+      text-decoration: none;
+    }
+
+    hr {
+      margin: 24px 0;
+      border: none;
+      height: 2px;
+      background: linear-gradient(90deg, #eedbcb, #cfa87c, #eedbcb);
+    }
+
+    @media (max-width: 720px) {
+      .header-flex {
+        flex-direction: column;
+        gap: 12px;
+      }
+      h1 {
+        font-size: 2.2rem;
+      }
+      h2 {
+        font-size: 1.7rem;
+      }
+      .container {
+        padding: 0 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container header-flex">
+    <div class="logo">
+      <h1>✦ TREND 2026 ✦</h1>
+      <p>будущее уже в гардеробе</p>
+    </div>
+    <nav aria-label="Главная навигация">
+      <ul>
+        <li><a href="#trends">Тренды</a></li>
+        <li><a href="#musthave">Must-have</a></li>
+        <li><a href="#colors">Палитра</a></li>
+        <li><a href="#stylist">Советы</a></li>
+        <li><a href="https://www.vogue.com/fashion" target="_blank" rel="noopener noreferrer">Vogue</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="container">
+  <main>
+    <!-- Вступление с h1 и кратким описанием -->
+    <section aria-labelledby="main-heading">
+      <h1 id="main-heading">Модные тренды 2026: что носить девушкам</h1>
+      <p style="font-size: 1.2rem; margin-bottom: 24px;">Смелые эксперименты, эко-футуризм и возвращение чувственности. Мы собрали главные направления сезона, чтобы ты сияла в 2026 году. От цифрового шика до балеткора 2.0 — рассказываем, что действительно стоит носить уже сейчас.</p>
+      <figure style="margin: 20px 0; text-align: center;">
+        <img src="https://picsum.photos/id/106/900/400" alt="Абстрактная модная фотосессия: ткани и силуэты 2026" style="width:100%; border-radius: 36px; max-height: 400px; object-fit: cover; box-shadow: 0 12px 20px rgba(0,0,0,0.1);">
+        <figcaption style="margin-top: 10px; font-style: italic; color: #6e5744;">Атмосфера будущего сезона: слои, текстуры и технологичные детали</figcaption>
+      </figure>
+    </section>
+
+    <!-- Основные тренды (уровень h2, внутри h3, списки и картинки) -->
+    <section id="trends">
+      <h2>✨ Главные тренды 2026 ✨</h2>
+      <div class="trend-grid">
+        <article class="trend-item">
+          <img src="https://picsum.photos/id/20/300/400" alt="Модель в прозрачных слоях и металлических аксессуарах" loading="lazy">
+          <h3>Кибер-шик & Smart-ткани</h3>
+          <p>Светодиодные нити, термохромные принты и одежда, меняющая цвет. Модные дома интегрируют микро-LED в повседневную одежду.</p>
+        </article>
+        <article class="trend-item">
+          <img src="https://picsum.photos/id/36/300/400" alt="Элегантный костюм из переработанного денима" loading="lazy">
+          <h3>Upcycling Renaissance</h3>
+          <p>Экологичный подход на пике: вещи из переработанного денима, винтажные лоскуты, апсайкл-джинсы с авторской вышивкой.</p>
+        </article>
+        <article class="trend-item">
+          <img src="https://picsum.photos/id/26/300/400" alt="Образ в стиле балеткор с пачкой и кроссовками" loading="lazy">
+          <h3>Балеткор 2.0</h3>
+          <p>Нежные пачки, ленты на щиколотках, корсетные топы и вязаные гетры в уличной моде. Романтика встречает спорт-шик.</p>
+        </article>
+      </div>
+      <!-- список ul с ключевыми направлениями -->
+      <div class="trend-card" style="margin-top: 20px;">
+        <h3>🚀 Топ-5 трендов, которые задают тон</h3>
+        <ul style="margin-left: 28px; line-height: 1.7; font-size: 1.05rem;">
+          <li><strong>3D-флоралистика</strong> — объемные аппликации и цветы из органзы на пальто и платьях.</li>
+          <li><strong>Супер-объемные плечи</strong> — блейзеры с гипертрофированными линиями, как из 80-х, но футуристичный крой.</li>
+          <li><strong>Акварельный деним</strong> — градиентные оттенки и размытые принты на куртках и юбках.</li>
+          <li><strong>Прозрачные слои</strong> — вуаль, сетка, шифон в многослойных образах.</li>
+          <li><strong>Металлизированная кожа</strong> — серебро и хром в аксессуарах, обуви и плащах.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Список must-have вещей + нумерованный список (уровень h2) -->
+    <section id="musthave">
+      <h2>🛍️ Что обязательно стоит носить в 2026</h2>
+      <div class="musthave-list">
+        <ol style="margin-left: 24px;">
+          <li><strong>Платье-трансформер</strong> — одна модель, 7 способов носить (благодаря завязкам и клипсам).</li>
+          <li><strong>Ботфорты на платформе «лунный кратер»</strong> — тракторная подошва с рельефом будущего.</li>
+          <li><strong>Сумка-медитатор</strong> — мягкие бесформенные баулы из экокожи с тактильными вставками.</li>
+          <li><strong>Умные очки с AR-дисплеем</strong> (уже не фантастика) — модный гаджет и аксессуар в одном.</li>
+          <li><strong>Жилет из переработанного меха</strong> — пушистые текстуры нейтральных тонов.</li>
+          <li><strong>Кроп-топ с асимметрией + юбка-карандаш</strong> — классика, переосмысленная в цифровой эстетике.</li>
+        </ol>
+        <hr>
+        <p>⭐ <strong>Инсайдерский совет:</strong> миксовать фактуры — матовый трикотаж с лаковой кожей и сеткой. Не бойтесь экспериментов, 2026 год — год смелых решений!</p>
+      </div>
+    </section>
+
+    <!-- Цветовая палитра + картинка/цветные блоки -->
+    <section id="colors">
+      <h2>🎨 Цветовая палитра 2026: от цифровой лаванды до терракотовой пыли</h2>
+      <div class="color-palette">
+        <div class="color-swatch" style="background: #B6C9D0;">Цифровая лаванда</div>
+        <div class="color-swatch" style="background: #E3B87C;">Пыльный шафран</div>
+        <div class="color-swatch" style="background: #6F4E3A;">Терракотовая пыль</div>
+        <div class="color-swatch" style="background: #9ABF8E;">Эвкалиптовый туман</div>
+        <div class="color-swatch" style="background: #D6B4D4;">Лиловый нектар</div>
+      </div>
+      <figure>
+        <img src="https://picsum.photos/id/29/800/300" alt="Градиент цветов модной палитры 2026" style="width:100%; border-radius: 28px; margin-top: 12px;">
+        <figcaption>Неоновые вкрапления + приглушенная база — главный цветовой код сезона</figcaption>
+      </figure>
+    </section>
+
+    <!-- aside с советами стилистов и внешними ссылками -->
+    <aside id="stylist">
+      <h3>💡 Совет от fashion-директора института трендов</h3>
+      <p><q>В 2026 году мода — это диалог между технологиями и экологией. Носите то, что подчеркивает индивидуальность, добавляйте «умные» аксессуары и не бойтесь гипертрофированных силуэтов.</q> — Анна Вэй, куратор Neo-Trend Lab.</p>
+      <p>🔥 <strong>Самые ожидаемые коллаборации:</strong> <a href="https://www.cosmopolitan.com/style-beauty/fashion/" target="_blank" rel="noopener noreferrer">Cosmopolitan</a> и <a href="https://www.harpersbazaar.com/fashion/" target="_blank" rel="noopener noreferrer">Harper's Bazaar</a> уже называют 2026 годом «ренессанса смелых принтов».</p>
+      <div>
+        <a href="https://www.instagram.com/explore/tags/trends2026/" class="button-link" target="_blank" rel="noopener noreferrer">#Trends2026 вдохновение →</a>
+        <a href="#" class="button-link" style="background: #7f6242; margin-left: 12px;">Наверх ↑</a>
+      </div>
+    </aside>
+
+    <!-- Дополнительная секция с гиперссылками на ресурсы, используя семантический article и ссылки -->
+    <article style="background: #fff6ed; border-radius: 32px; padding: 24px 30px;">
+      <h2>📌 Где следить за модными новинками 2026?</h2>
+      <p>Подписывайтесь на обновления ведущих fashion-платформ и не пропускайте показы:</p>
+      <ul style="margin: 18px 0 0 28px;">
+        <li><a href="https://www.vogue.ru/" target="_blank" rel="noopener noreferrer">Vogue Russia — аналитика трендов</a></li>
+        <li><a href="https://www.elle.com/fashion/" target="_blank" rel="noopener noreferrer">ELLE — коллекции и стритстайл</a></li>
+        <li><a href="https://www.whowhatwear.com/fashion-trends" target="_blank" rel="noopener noreferrer">Who What Wear — тренды будущего</a></li>
+      </ul>
+      <p style="margin-top: 20px;">⭐ Чтобы всегда быть в курсе, добавьте страницу в закладки и следите за обновлениями гида!</p>
+    </article>
+  </main>
+</div>
+
+<footer>
+  <div class="container">
+    <p>© 2026 | Модный гид «Trend 2026» — создано в рамках учебного проекта по семантической вёрстке HTML5.</p>
+    <p>Все изображения носят иллюстративный характер. <a href="https://validator.w3.org/" target="_blank" rel="noopener noreferrer">Проверить валидность HTML →</a> | <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub Pages проект</a></p>
+    <p style="margin-top: 12px;">✨ Стиль будущего начинается сегодня. Будьте собой — это самый главный тренд ✨</p>
+  </div>
+</footer>
+
+</body>
+</html>
